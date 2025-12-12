@@ -1,0 +1,46 @@
+{
+  "nav": {
+    "home": "Home",
+    "motorcycles": "Motorcycle Accessories",
+    "bicycles": "Bicycle Accessories",
+    "contact": "Contact"
+  },
+  "home": {
+    "title": "THE WORLD LEADER IN EQUIPMENT AND ACCESSORIES",
+    "subtitle": "Now in Paraguay"
+  },
+  "motorcycles": {
+    "title": "Motorcycle Accessories",
+    "description": "Find everything you need for your motorcycle"
+  },
+  "bicycles": {
+    "title": "Bicycle Accessories",
+    "description": "Complete cycling gear for your bicycle"
+  },
+  "contact": {
+    "title": "Contact Form",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone",
+      "message": "Message",
+      "submit": "Submit",
+      "namePlaceholder": "Your full name",
+      "emailPlaceholder": "your@email.com",
+      "phonePlaceholder": "+595 XXX XXXX",
+      "messagePlaceholder": "Your message here..."
+    }
+  },
+  "contactData": {
+    "title": "Received Contact Data",
+    "noData": "No data registered"
+  },
+  "footer": {
+    "company": "Rockbros - bicycle accessories and clothing",
+    "address": "Address: Main Street 1234",
+    "phone": "Phone: +595 123 456",
+    "email": "Email: info@rockbros.com"
+  },
+  "theme": "Theme",
+  "language": "Language"
+}

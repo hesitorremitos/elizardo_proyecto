@@ -1,0 +1,162 @@
+.banner {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 5;
+  overflow: hidden;
+  margin-bottom: 40px;
+  max-height: 600px;
+  border-radius: 0;
+}
+
+.banner-slides {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.banner-slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transition: opacity 0.8s ease-in-out;
+}
+
+.banner-slide.active {
+  opacity: 1;
+  z-index: 1;
+}
+
+.banner-overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.3) 0%, rgba(0, 0, 0, 0.6) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner-content {
+  color: white;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 40px 50px;
+  max-width: 700px;
+  border-radius: 8px;
+}
+
+.banner-content h1 {
+  font-size: 32px;
+  margin: 0 0 12px 0;
+  line-height: 1.2;
+  color: #2ecc71;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.banner-content p {
+  font-size: 14px;
+  margin: 0;
+  color: #cccccc;
+  font-weight: 500;
+}
+
+.banner-control {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(255, 255, 255, 0.7);
+  color: #333;
+  border: none;
+  width: 50px;
+  height: 50px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  z-index: 10;
+  transition: all 0.3s ease;
+  font-size: 24px;
+}
+
+.banner-control:hover {
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+.banner-control.prev {
+  left: 20px;
+}
+
+.banner-control.next {
+  right: 20px;
+}
+
+.banner-dots {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+  z-index: 10;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.5);
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.dot.active {
+  background-color: white;
+  width: 12px;
+  height: 12px;
+}
+
+.dot:hover {
+  background-color: rgba(255, 255, 255, 0.8);
+}
+
+@media (max-width: 767px) {
+  .banner {
+    aspect-ratio: 16 / 8;
+    margin-bottom: 24px;
+    border-radius: 0;
+  }
+
+  .banner-content {
+    padding: 20px 25px;
+    max-width: 90%;
+  }
+
+  .banner-content h1 {
+    font-size: 18px;
+    margin-bottom: 8px;
+  }
+
+  .banner-content p {
+    font-size: 12px;
+  }
+
+  .banner-control {
+    display: none;
+  }
+
+  .banner-dots {
+    bottom: 15px;
+    gap: 8px;
+  }
+
+  .dot {
+    width: 10px;
+    height: 10px;
+  }
+}

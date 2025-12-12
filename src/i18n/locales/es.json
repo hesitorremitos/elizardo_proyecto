@@ -1,0 +1,46 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "motorcycles": "Accesorios para Motocicletas",
+    "bicycles": "Accesorios para Bicicletas",
+    "contact": "Contacto"
+  },
+  "home": {
+    "title": "EL LIDER MUNDIAL EN EQUIPAMIENTO Y ACCESORIOS",
+    "subtitle": "Ahora en Paraguay"
+  },
+  "motorcycles": {
+    "title": "Accesorios para Motocicletas",
+    "description": "Encuentra todo lo que necesitas para tu motocicleta"
+  },
+  "bicycles": {
+    "title": "Accesorios para Bicicletas",
+    "description": "Equipo completo de ciclismo para tu bicicleta"
+  },
+  "contact": {
+    "title": "Formulario de Contacto",
+    "form": {
+      "name": "Nombre",
+      "email": "Correo Electrónico",
+      "phone": "Teléfono",
+      "message": "Mensaje",
+      "submit": "Enviar",
+      "namePlaceholder": "Tu nombre completo",
+      "emailPlaceholder": "tu@email.com",
+      "phonePlaceholder": "+595 XXX XXXX",
+      "messagePlaceholder": "Tu mensaje aquí..."
+    }
+  },
+  "contactData": {
+    "title": "Datos de Contacto Recibidos",
+    "noData": "No hay datos registrados"
+  },
+  "footer": {
+    "company": "Rockbros - accesorios e indumentaria para la bicicleta",
+    "address": "Dirección: Calle Principal 1234",
+    "phone": "Tel: 0595 123 456",
+    "email": "Email: info@rockbros.com"
+  },
+  "theme": "Tema",
+  "language": "Idioma"
+}
